@@ -1,0 +1,156 @@
+<!-- 
+#  Project-Name : EcoCycle India
+#  Developer : Rohit Yadav
+#  Description : Our EcoCycle India website is dedicated to promoting sustainable practices and proper disposal of electronic waste. 
+ -->
+
+<!-- contact.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - EcoCycle India</title>
+    <link rel="stylesheet" href="contact.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+  </head>
+  <style>
+    #contact-txt {
+      font-weight: bold;
+      font-size: 27px;
+      width: 16%;
+      overflow: hidden;
+      display: inline-block;
+      border-right: 1px solid #000;
+      white-space: nowrap;
+      margin: 0 auto;
+      letter-spacing: 4px;
+      animation: contact-txt 2s steps(40, end);
+    }
+    @keyframes contact-txt {
+      0% {
+        width: 0;
+      }
+      100% {
+        width: 16%;
+      }
+    }
+  </style>
+ <body onload="n3()">
+  <body style="background-color: #f0fff0;">
+  <header style="background: linear-gradient(to right, #012840, #0353a4); padding: 30px; text-align: center; color: white; position: relative; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+    <img src="th (2).jpg" alt="E-Waste Logo" style="position: absolute; left: 30px; top: 50%; transform: translateY(-50%); height: 70px; width: 70px; border-radius: 12px; box-shadow: 0px 0px 6px rgba(255, 255, 255, 0.5);" />
+    <h1 style="font-size: 3rem; font-weight: 800; letter-spacing: 2px; text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.4);">EcoCycle India</h1>
+  </header>
+
+  <nav style="background-color: #001f3f; padding: 12px 0; box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2); position: sticky; top: 0; z-index: 100;">
+    <ul class="headings" style="font-size: 20px; list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 40px;">
+      <li class="nav-class"><a href="login.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">Home</a></li>
+      <li class="nav-class"><a href="about.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">About</a></li>
+      <li class="nav-class"><a href="services.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">Services</a></li>
+      <li class="nav-class"><a href="contact.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">Contact</a></li>
+      <li class="nav-class"><a href="dashboard.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">Dashboard</a></li>
+    <li class="nav-class"><a href="impact.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">Impact</a></li>
+    </ul>
+  </nav>
+
+    <section id="contact">
+     <h2 id="about-text">
+    Turn E-Waste into
+    <b
+      style="
+        color: #002a54ef;
+        text-shadow: 1px 1px 3px lightblue;
+        text-decoration: underline;
+      "
+      >Opportunity!</b
+    >
+  </h2>
+<section class="contact-section">
+  <div class="contact-container">
+    <h1>Book your Pickup Today</h1>
+    <form id="contact-form" method="POST" action="/contact">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" id="btn">Send Message</button>
+    </form>
+  </div>
+</section>
+    <div id="popup">
+      <span id="close" onclick="cln()">close</span>
+      <h2>Thank you for contacting us!</h2>
+      <p style="text-align: center;">We'ill be touch soon.</p>
+    </div>
+
+     <footer>
+  <div class="footer-content">
+
+    <!-- Grid with 3 Columns -->
+    <div class="footer-sections">
+      <!-- Contact Info -->
+      <div class="footer-column">
+        <h1 style="color: #004B93;">Contact</h1>
+        <p style="font-size: 18px;">
+          <strong>EcoCycle India Pvt. Ltd.</strong><br>
+          D 1/1, Hayes Court, 3rd Floor,<br>
+          11/9, Hayes Road (Off Richmond Road),<br>
+          Bengaluru - 560025<br>
+          Tel: +91 80 222 76829<br>
+          ewaste@EcoCycle Indiaindia.com<br>
+          73377 30707<br>
+          Toll Free: 1800 102 4780
+        </p>
+      </div>
+      <br><br><br><br>
+      <!-- Sitemap -->
+      <div class="footer-column"> 
+         <h1 style="color: #004B93;">Sitemaps</h1>
+        <ul class="footer-links">
+         <li ><a href="login.html" style="font-size: 18px;">Home</a></li>
+          <li><a href="about.html" style="font-size: 18px;">About Us</a></li>
+          <li><a href="services.html" style="font-size: 18px;">Services</a></li>
+          <li><a href="contact.html" style="font-size: 18px;">Contact</a></li>
+          <li><a href="dashboard.html" style="font-size: 18px;">Dashboard</a></li>
+          <li><a href="impact.html" style="font-size: 18px;">Impact</a></li></ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h1 style="color: #004B93;">Quick Links</h1>
+        <ul class="footer-links">
+          <li><a href="#" style="font-size: 18px;">SOGO COMPUTERS</a></li>
+          <li><a href="#" style="font-size: 18px;">SOGO IT RENTALS</a></li>
+          <li><a href="#" style="font-size: 18px;">RENEWED BY EcoCycle India</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Divider and bottom part -->
+    <hr style="margin: 30px 0; border-color: rgba(255,255,255,0.2);" />
+
+    <p>&copy; 2023 EcoCycle India. All rights reserved.</p>
+    <ul class="social-links">
+      <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+      <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+      <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+      <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+    </ul>
+  </div>
+</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

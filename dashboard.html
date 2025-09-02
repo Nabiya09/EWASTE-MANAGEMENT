@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Dashboard | eWaste</title>
+  <link rel="stylesheet" href="index.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+<style>
+  body {
+  background: linear-gradient(to right, #e6f9ff, #f1fcff); /* light eco background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #002a54;
+}
+
+#about {
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 42, 84, 0.2);
+}
+
+
+
+
+
+#about:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 42, 84, 0.3);
+}
+
+#about-text {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #002a54;
+}
+
+#about p {
+  color: #333;
+  line-height: 1.8;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 1rem;
+}
+
+/* Card Styling */
+.card {
+  border: none;
+  border-radius: 15px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 42, 84, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 42, 84, 0.15);
+}
+
+.card-title {
+  color: #00557e;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.display-5 {
+  font-size: 2.5rem;
+  color: #002a54;
+  font-weight: 700;
+}
+
+.text-muted {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Progress Section */
+.progress {
+  height: 25px;
+  background-color: #d9f4f8;
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.progress-bar {
+  background-color: #00bcd4;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.5s ease;
+  border-radius: 50px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .display-5 {
+    font-size: 2rem;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+}
+
+footer {
+  background-color: #ffffff;
+  border-top: 5px solid #0353a4; /* blue line at the top */
+  color: #222;
+  padding: 40px 20px 20px;
+  text-align: center;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  text-align: left;
+  margin-bottom: 30px;
+  padding: 0 10px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-column h4 {
+  color: #0353a4;
+  margin-bottom: 15px;
+  font-size: 18px;
+  text-decoration: underline;
+}
+
+.footer-column p,
+.footer-column a {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.7;
+  text-decoration: none;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a:hover {
+  color: #0353a4;
+  text-decoration: underline;
+}
+
+footer hr {
+  border-color: rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+}
+
+.social-links {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.social-links li {
+  display: inline-block;
+  margin: 0 8px;
+}
+
+.social-links a {
+  color: #0353a4;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #00bcd4;
+}
+#fact-box {
+  border-left: 5px solid #00b894;
+}
+
+
+  </style>
+</head>
+<body style="background-color: #f0fff0;">
+<header style="background: linear-gradient(to right, #012840, #0353a4); padding: 30px; text-align: center; color: white; position: relative; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+  <img src="th (2).jpg" alt="E-Waste Logo" style="position: absolute; left: 30px; top: 50%; transform: translateY(-50%); height: 70px; width: 70px; border-radius: 12px; box-shadow: 0px 0px 6px rgba(255, 255, 255, 0.5);" />
+  <h1 style="font-size: 3rem; font-weight: 800; letter-spacing: 2px; text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.4);">EcoCycle India</h1>
+</header>
+
+<nav style="background-color: #001f3f; padding: 12px 0; box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2); position: sticky; top: 0; z-index: 100;">
+  <ul class="headings" style="font-size: 20px; list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 40px;">
+    <li class="nav-class"><a href="login.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">Home</a></li>
+    <li class="nav-class"><a href="about.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">About</a></li>
+    <li class="nav-class"><a href="services.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">Services</a></li>
+    <li class="nav-class"><a href="contact.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">Contact</a></li>
+    <li class="nav-class"><a href="dashboard.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">Dashboard</a></li>
+  <li class="nav-class"><a href="impact.html" style="color: white; text-decoration: none; font-weight: 600; transition: 0.3s;">Impact</a></li>
+  </ul>
+</nav>
+
+  <section id="about" style="padding: 10px; margin: 10px 100px;">
+  <h2 id="about-text">
+    Welcome Back,
+    <b
+      style="
+        color: #002a54ef;
+        text-shadow: 1px 1px 3px lightblue;
+        text-decoration: underline;
+      "
+      >Eco Warrior!</b>
+  </h2>
+    <p class="mb-0">Track your points, contributions, and rewards here.</p>
+  </section>
+ 
+  <div class="container mt-5">
+
+    <div class="row text-center">
+      <!-- Points -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm border-success">
+          <div class="card-body">
+            <h4 class="card-title text-success"><i class="fas fa-coins"></i> Points Earned</h4>
+            <p class="display-5 fw-bold" id="points"></p>
+            <p class="text-muted">You’ve earned these points by disposing 6 e-waste items responsibly!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contributions -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm border-success">
+          <div class="card-body">
+            <h4 class="card-title text-success"><i class="fas fa-recycle"></i> Items Recycled</h4>
+            <p class="display-5 fw-bold" id="items"></p>
+            <p class="text-muted">You’re actively contributing to a cleaner planet 🌍</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rewards -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm border-success">
+          <div class="card-body">
+            <h4 class="card-title text-success"><i class="fas fa-award"></i> Reward Tier</h4>
+            <p class="display-5 fw-bold" id="tier"></p>
+            <p class="text-muted">Keep recycling to reach Gold tier and unlock special rewards!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Progress Section -->
+    <div class="row mt-5">
+      <div class="col-md-12">
+        <div class="card p-4 shadow-sm border-success">
+          <h5 class="text-success">Your Recycling Journey</h5>
+          <p class="mb-2">Progress to next reward tier:</p>
+          <div class="progress mb-2" style="height: 25px;">
+            <div class="progress-bar bg-success" role="progressbar" style="width: 0%;" aria-valuemin="0" aria-valuemax="100">
+</div> <p class="text-muted" id="nextTierText"></p>
+
+
+          </div>
+          <p class="text-muted">Recycle 4 more items to unlock Gold benefits.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <div class="container mt-5">
+  <div class="card p-4 shadow-sm border-success text-center" id="fact-box">
+    <h4 class="text-success">🌍 Did You Know?</h4>
+    <p id="fact-text" class="mt-3 fs-5 text-dark">
+      Loading fact...
+    </p>
+  </div>
+</div>
+<br>
+
+  <footer>
+  <div class="footer-content">
+
+    <!-- Grid with 3 Columns -->
+    <div class="footer-sections">
+      <!-- Contact Info -->
+      <div class="footer-column">
+        <h1 style="color: #004B93;">Contact</h1>
+        <p style="font-size: 18px;">
+          <strong>EcoCycle India Pvt. Ltd.</strong><br>
+          D 1/1, Hayes Court, 3rd Floor,<br>
+          11/9, Hayes Road (Off Richmond Road),<br>
+          Bengaluru - 560025<br>
+          Tel: +91 80 222 76829<br>
+          ewaste@EcoCycleIndia.com<br>
+          73377 30707<br>
+          Toll Free: 1800 102 4780
+        </p>
+      </div>
+      <br><br><br><br>
+      <!-- Sitemap -->
+      <div class="footer-column"> 
+         <h1 style="color: #004B93;">Sitemaps</h1>
+        <ul class="footer-links">
+         <li ><a href="login.html" style="font-size: 18px;">Home</a></li>
+          <li><a href="about.html" style="font-size: 18px;">About Us</a></li>
+          <li><a href="services.html" style="font-size: 18px;">Services</a></li>
+          <li><a href="contact.html" style="font-size: 18px;">Contact</a></li>
+          <li><a href="dashboard.html" style="font-size: 18px;">Dashboard</a></li>
+        <li><a href="impact.html" style="font-size: 18px;">Impact</a></li> </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h1 style="color: #004B93;">Quick Links</h1>
+        <ul class="footer-links">
+          <li><a href="#" style="font-size: 18px;">SOGO COMPUTERS</a></li>
+          <li><a href="#" style="font-size: 18px;">SOGO IT RENTALS</a></li>
+          <li><a href="#" style="font-size: 18px;">RENEWED BY EcoCycle India</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Divider and bottom part -->
+    <hr style="margin: 30px 0; border-color: rgba(255,255,255,0.2);" />
+
+    <p>&copy; 2023 EcoCycle India. All rights reserved.</p>
+    <ul class="social-links">
+      <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+      <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+      <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+      <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+<script>
+  const facts = [
+    "Only 17% of global e-waste is properly recycled.",
+    "E-waste contains valuable metals like gold, silver, and platinum.",
+    "A typical smartphone contains over 60 different elements.",
+    "One million recycled laptops saves energy equal to powering 3,500 homes a year!",
+    "E-waste is the fastest-growing domestic waste stream in the world.",
+    "Throwing away 1 phone wastes over $1 worth of precious metals.",
+    "Recycling 1 million cell phones can recover 35,000 pounds of copper.",
+    "Improper disposal of e-waste leads to soil and water pollution.",
+    "TVs and monitors contain leaded glass that is harmful if not recycled.",
+    "Up to 90% of e-waste is illegally dumped or traded.",
+    "E-waste is the fastest-growing municipal waste stream in the world.",
+    "A typical smartphone contains over 60 different elements including gold, silver, copper, and rare earths.",
+    "Throwing away 1 phone wastes over $1 worth of precious metals.",
+    "Recycling 1 million laptops saves enough electricity to power 3,500 U.S. homes for a year.",
+    "1 ton of e-waste contains 100 times more gold than 1 ton of gold ore.",
+    "Each year, 50 million metric tons of e-waste are generated — that's more than the weight of all commercial aircraft ever built.",
+    "Informally recycled e-waste can expose workers to dangerous levels of lead, mercury, and cadmium.",
+    "Children in e-waste recycling areas often show signs of lead poisoning and impaired growth.",
+    "Burning circuit boards releases toxic fumes including dioxins and furans.",
+    "Up to 90% of e-waste generated is illegally dumped or traded each year.",
+    "India is the third largest producer of e-waste in the world, after China and the U.S.",
+    "Small electronics like chargers, headphones, and cables often get overlooked — but they add up!",
+    "Recycling a desktop computer can recover up to 25 kilograms of valuable materials.",
+    ];
+
+  const factText = document.getElementById("fact-text");
+
+  function showRandomFact() {
+    const index = Math.floor(Math.random() * facts.length);
+    factText.textContent = facts[index];
+  }
+
+  // Load initial fact
+  showRandomFact();
+
+  // Change fact every 10 seconds
+  setInterval(showRandomFact, 5000);
+
+  // You can fetch this from database later
+  const itemsRecycled = 6;
+  const pointsPerItem = 10;
+  const totalPoints = itemsRecycled * pointsPerItem;
+
+  // Tier logic
+  let tier = 'Bronze';
+  let nextTier = 'Silver';
+  let tierThreshold = 50;
+
+  if (totalPoints >= 100) {
+    tier = 'Gold';
+    nextTier = 'Platinum';
+    tierThreshold = 200;
+  } else if (totalPoints >= 50) {
+    tier = 'Silver';
+    nextTier = 'Gold';
+    tierThreshold = 100;
+  }
+
+  // Calculate progress %
+  const progressPercent = Math.min(100, (totalPoints / tierThreshold) * 100);
+  const itemsToNextTier = Math.ceil((tierThreshold - totalPoints) / pointsPerItem);
+
+  // Update UI
+  document.getElementById("points").textContent = totalPoints;
+  document.getElementById("items").textContent = itemsRecycled;
+  document.getElementById("tier").textContent = tier;
+  document.querySelector(".progress-bar").style.width = `${progressPercent}%`;
+  document.querySelector(".progress-bar").textContent = `${Math.floor(progressPercent)}% to ${nextTier}`;
+  document.querySelector(".progress").nextElementSibling.textContent =
+    `Recycle ${itemsToNextTier} more items to unlock ${nextTier} benefits.`;
+    document.getElementById("nextTierText").textContent =
+  `Recycle ${itemsToNextTier} more items to unlock ${nextTier} benefits.`;
+
+</script>
+</html>

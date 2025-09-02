@@ -1,0 +1,279 @@
+/* Reset some default styles */
+body,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+/* Basic styles */
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #002a54ef;
+  color: #fff;
+  padding: 25px 20px 25px 50px;
+  text-align: center;
+  position: relative;
+}
+
+header h1 {
+  text-shadow: 5px 3px 5px rgb(0, 0, 0);
+}
+
+#about-text {
+  width: 50%;
+  overflow: hidden;
+  display: inline-block;
+  border-right: 1px solid #000;
+  white-space: nowrap;
+  margin: 0 auto;
+  letter-spacing: 4px;
+  animation: about-txt 3.6s steps(40, end);
+}
+@keyframes about-txt {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 50%;
+  }
+}
+
+section {
+  padding: 40px;
+  text-align: center;
+}
+#about {
+  background: linear-gradient(to right, #e6f7ff, #ffffff);
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 42, 84, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#about:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 42, 84, 0.3);
+}
+
+#about-text {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #002a54;
+}
+
+#about p {
+  color: #333;
+  line-height: 1.8;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+#e-waste {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  position: absolute;
+  top: 18%;
+  left: 10%;
+}
+
+nav {
+  background-color: rgba(40, 39, 39, 0.509);
+  padding: 10px;
+  position: sticky;
+  top: 0%;
+  z-index: 1;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  color: #fff;
+  display: inline-block;
+  padding: 10px;
+  text-decoration: none;
+}
+
+.nav-class {
+  margin-left: 20px;
+}
+
+.nav-class a:hover {
+  text-decoration: underline;
+  color: white;
+  font-weight: bold;
+  background-color: #02356cc1;
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+.process-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  padding: 20px 0;
+}
+
+.process-step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  animation: fadeSlideIn 1s ease-out both;
+}
+
+.process-step.reverse {
+  flex-direction: row-reverse;
+}
+
+.step-image {
+  flex: 1 1 300px;
+  max-width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+.step-image:hover {
+  transform: scale(1.05);
+}
+
+.step-info {
+  flex: 1 1 400px;
+  max-width: 600px;
+}
+
+.step-info h3 {
+  color: #0353a4;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.step-info p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Animation */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .process-step, .process-step.reverse {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .step-image {
+    max-width: 100%;
+  }
+
+  .step-info {
+    max-width: 100%;
+  }
+}
+footer {
+  background-color: #ffffff;
+  border-top: 5px solid #0353a4; /* blue line at the top */
+  color: #222;
+  padding: 40px 20px 20px;
+  text-align: center;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  text-align: left;
+  margin-bottom: 30px;
+  padding: 0 10px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-column h4 {
+  color: #0353a4;
+  margin-bottom: 15px;
+  font-size: 18px;
+  text-decoration: underline;
+}
+
+.footer-column p,
+.footer-column a {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.7;
+  text-decoration: none;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a:hover {
+  color: #0353a4;
+  text-decoration: underline;
+}
+
+footer hr {
+  border-color: rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+}
+
+.social-links {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.social-links li {
+  display: inline-block;
+  margin: 0 8px;
+}
+
+.social-links a {
+  color: #0353a4;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #00bcd4;
+}
